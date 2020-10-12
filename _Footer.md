@@ -1,0 +1,1 @@
+![CodeQL](https://github.com/ali32109/wallet-Android-sdk/workflows/CodeQL/badge.svg)
